@@ -2,7 +2,7 @@
 layout: portfolio-detail
 title: 아이리스 온라인
 permalink: /portfolio/iris/
-description: PC 3D MMORPG 아이리스 온라인의 상용화와 러시아 현지화. Twitter OAuth 연동을 포함해 클라이언트·서버·DB 풀스택 개발을 수행했습니다.
+description: PC 3D MMORPG 아이리스 온라인의 상용화와 러시아 현지화. Twitter 연동, 커뮤니티·유료 아이템 기능을 클라이언트부터 서버·DB까지 연계해 개발했습니다.
 image: /images/portfolio/iris_image1.webp
 ---
 
@@ -19,9 +19,10 @@ image: /images/portfolio/iris_image1.webp
 
   <div class="project-details">
     <p><strong>개발 기간:</strong> 2009.09 - 2011.05</p>  
-    <p><strong>개발 환경:</strong> C++, WinAPI, STL, Visual Studio, MFC, GameBryo, Perforce</p>  
+    <p><strong>개발 환경:</strong> C++, GameBryo, WinAPI, STL, MFC, MSSQL, Visual Studio, Perforce</p>  
     <p><strong>플랫폼:</strong> Windows</p>  
     <p><strong>개발 규모:</strong> 전체 25~30인 중 클라이언트 4~5인</p>
+    <p><strong>담당 역할:</strong> 클라이언트 개발 · 서버·DB 연계 개발 · 러시아 현지화</p>
   </div>
 
   <div class="project-description">
@@ -35,18 +36,17 @@ image: /images/portfolio/iris_image1.webp
   <div class="feature-section">
     <h3>외부 SNS 서비스 연동</h3>
     <ul>
-      <li>Twitcurl 라이브러리를 활용하여 Twitter 기능을 클라이언트에 연동</li>
-      <li>게임 내 Twitter 로그인/로그아웃, 타임라인 조회, 트윗 작성, 리트윗, 팔로우 기능 구현</li>
-      <li>게임 이벤트와 연동하여 Twitter 자동 알림 기능 구현</li>
+      <li>Twitcurl 라이브러리와 OAuth 인증으로 게임 안 Twitter 기능 연동</li>
+      <li>게임 안에서 Twitter 로그인·타임라인·트윗·리트윗·팔로우 구현</li>
+      <li>게임 이벤트가 생기면 자동으로 트윗을 올리는 기능 구현</li>
     </ul>
   </div>
 
   <div class="feature-section">
     <h3>사용자 및 콘텐츠 기능 개발</h3>
     <ul>
-      <li>파티·길드·친구 등 사용자 간 커뮤니티 기능 개발 및 개선</li>
-      <li>캐시 아이템 기능과 외형 변경, 탈것 기능 구현</li>
-      <li>콘텐츠 단위의 서버·클라이언트·DB(MSSQL Stored Procedure) 연계 개발</li>
+      <li>파티·길드·친구 같은 커뮤니티 기능과 유료 아이템 기능 개발</li>
+      <li>클라이언트부터 서버·DB(MSSQL Stored Procedure)까지 콘텐츠 단위로 연계 개발</li>
     </ul>
   </div>
 
@@ -62,9 +62,9 @@ image: /images/portfolio/iris_image1.webp
 <div class="project-section">
   <h2>주요 성과</h2>
   <ul>
-    <li>Twitter API 및 Twitcurl 라이브러리를 활용한 외부 서비스 연동 기능 구현</li>
-    <li>콘텐츠 단위의 서버·클라이언트·DB 연계 개발 경험 확보</li>
-    <li>러시아 서비스 현지화 및 런칭, 이후 패치 및 유지보수 수행</li>
+    <li>외부 SNS 서비스와 게임 이벤트를 연결한 소셜 기능 구현</li>
+    <li>클라이언트부터 서버·DB까지 콘텐츠 단위 기능 개발 경험 확보</li>
+    <li>러시아 서비스 런칭 및 운영 대응</li>
   </ul>
 </div>
 
@@ -78,7 +78,7 @@ image: /images/portfolio/iris_image1.webp
   </div>
 
   <div class="challenge-section">
-    <h3>풀스택 개발 경험</h3>
+    <h3>클라이언트·서버·DB 통합 개발</h3>
     <p>초기 클라이언트 개발에서 시작하여 점차 서버와 데이터베이스(MSSQL Stored Procedure) 작업까지 담당하게 되면서, 컨텐츠 시스템 단위에 아키텍처를 이해하고 개발할 수 있는 역량을 키웠습니다. </p>
   </div>
 </div>
@@ -105,7 +105,7 @@ image: /images/portfolio/iris_image1.webp
         <p>컨텐츠</p>
       </div>
       <div class="gallery-item">
-        <img src="{{ '/images/portfolio/iris_image3.webp' | relative_url }}" alt="" width="455" height="619" loading="lazy" decoding="async">트위터 연동 시스템">
+        <img src="{{ '/images/portfolio/iris_image3.webp' | relative_url }}" alt="트위터 연동 시스템" width="455" height="619" loading="lazy" decoding="async">
         <p>트위터 연동 시스템</p>
       </div>
       <div class="gallery-item">

@@ -1,14 +1,14 @@
 # 홈(index) 화면 문구와 요약 데이터. 경력 상세 본문은 _config.yml의 Experience 항목을 그대로 사용한다.
 hero:
   title: 게임부터 디지털 트윈까지, 실시간 데이터를 다루는 클라이언트를 만들어 왔습니다.
-  lead: C#과 C++을 중심으로 Unity·CryEngine·GameBryo 엔진과 PC·모바일 멀티 플랫폼에서 서비스를 구축해 왔습니다. 기능 구현을 넘어 애플리케이션 구조 설계와 데이터 통신, 개발 도구 구축까지 맡아 왔고, 최근에는 AI 에이전트를 개발 과정에 활용해 생산성과 검증 효율을 높이고 있습니다.
+  lead: C#과 C++을 중심으로 클라이언트 소프트웨어를 개발해 왔으며, Unity, CryEngine, GameBryo 엔진과 Windows, macOS, Android, iOS 멀티 플랫폼 환경에서 서비스를 구축해 왔습니다. 게임, 메타버스, 3D 디지털 트윈 등 여러 도메인에서 클라이언트 기능 구현뿐 아니라 애플리케이션 구조 설계, 데이터 통신, 비동기 처리, UI 아키텍처, 성능 최적화, 개발 도구 구축까지 맡아 왔고, 최근에는 Claude Code 등 AI 에이전트를 개발 과정에 적극 활용해 생산성을 높이고 있습니다.
   strengths_title: 핵심 역량
   strengths:
     - C#·C++ 기반 애플리케이션 구조 설계 및 멀티 플랫폼 개발
-    - REST API·WebSocket·TCP·Kafka 기반 데이터 처리 설계
-    - 비동기 처리와 이벤트 기반 아키텍처를 활용한 안정적인 시스템 구현
+    - REST API·WebSocket·TCP·Kafka 기반 데이터 통신과 비동기 처리
+    - UI 아키텍처 설계와 성능 최적화
     - AI 에이전트를 활용한 개발 자동화와 테스트·에뮬레이터 기반 검증
-    - 멀티 사이트 빌드·구성 시스템과 개발 생산성을 높이는 도구 구축
+    - 고객 현장별 구성·빌드 자동화와 개발 생산성을 높이는 도구 구축
 
 profile:
   facts:
@@ -26,16 +26,20 @@ experience:
     role: 책임연구원 · 클라이언트
     period: 2025.08 – 재직 중
     projects:
+      - name: 브라우저 원격 렌더링 공용 런처
+        sub: Windows
+        items:
+          - 언리얼·유니티 앱을 창 없이 실행해 웹 브라우저로 스트리밍하는 C# 공용 런처와 설치·업데이트 체계 설계·구현
       - name: 건물 디지털 트윈 관제 시스템
         sub: Windows
         items:
           - Unity·C# 기반 3D 건물 디지털 트윈 클라이언트 개발 및 클라이언트 아키텍처 설계
           - REST API·Kafka로 수신한 시설물 상태·알림 정보를 3D 공간에 실시간 시각화
           - 데이터 소스를 Command 패턴으로 추상화한 하이브리드 통신 구조로, 서버·네트워크 상태와 무관한 개발·시연 환경 구축
-          - 멀티 사이트 구성·빌드 자동화 도구(Service Builder)를 설계해 신규 현장을 코드 수정 없이 설정만으로 추가
-          - Visual Scripting 연동 코드 자동 생성 등 반복 작업을 줄이는 개발 도구 제작
-          - 국내 대형 전자 제조사 건물 3개 사이트를 디지털 트윈으로 구축해 실시간 관제에 적용
-    stack: Unity, C#, Kafka, REST API, 비동기·Reactive Programming, Visual Scripting, CLI 빌드·CI 연동
+          - 고객 건물(현장)마다 다른 구성을 코드 수정 없이 설정 데이터만으로 추가·빌드하는 자동화 도구(Service Builder) 설계
+          - 디지털 트윈 3D 데이터 사전 생성 작업의 병목을 계측으로 찾아 처리 시간 약 80% 단축(210초→40초)
+          - 국내 대형 전자 제조사 건물 3개 현장을 디지털 트윈으로 구축해 실시간 관제에 적용
+    stack: Unity, C#, Kafka, REST API, 비동기·Reactive Programming, Visual Scripting, CLI 빌드·CI 연동, WebRTC, Node.js, Pixel Streaming
   직방:
     company: (주)직방
     role: Soma/Zed · 클라이언트
@@ -46,27 +50,30 @@ experience:
         items:
           - Unity·C# 기반 3D 가상 오피스의 초기 개발부터 B2B 유료 런칭과 운영까지 참여
           - Agora SDK 기반 화상 통화·화면 공유 등 실시간 커뮤니케이션 기능 개발
-          - MVP 기반 UI 프레임워크와 REST API·WebSocket 통신 구조 설계·개발
-          - Windows·macOS·Android·iOS 지원을 위해 Objective-C 네이티브 플러그인과 Electron·TypeScript 런처 개발·유지보수
-          - 사내 실사용자 피드백을 반영한 기능 개선과 운영 안정화
+          - 온디바이스 얼굴 인식(BlazeFace·Barracuda GPU 추론, Agora)으로 재석 여부를 판정하는 기능 구현
+          - MVP 기반 UI 프레임워크와 패킷 타입별 처리 로직을 연결하는 패킷 라우터 구조 설계·개발
+          - Windows C++ DLL·macOS Bundle 네이티브 API를 C# P/Invoke로 연동(OS 알림·창 정보)
+          - Electron·TypeScript PC 런처 유지보수·리팩토링
       - name: 직방 3D 단지 투어
         sub: 2020.11 – 2021.04 · Android, iOS
         items:
-          - React Native 앱에 Unity를 연동한 3D 아파트 단지 시뮬레이션 개발 및 런칭 (런칭 3개월 전 합류)
+          - React Native 앱에 Unity를 연동한 3D 아파트 단지 시뮬레이션 개발 및 런칭
           - 매물 메타데이터 시각화와 Material Pooling·Culling 기반 모바일 성능 최적화
-    stack: Unity, C#, WebRTC(Agora SDK), REST API, WebSocket, Objective-C, Electron, TypeScript
+          - 매물 시세·공시가격 API 연동과 응답 지연 시 이전 요청을 취소하는 비동기 처리
+          - Unity UI(UGUI) 전체 개선과 연출, 첫 사용자 온보딩 튜토리얼, 폴더블 기기 해상도 변경 대응
+    stack: Unity, C#, WebRTC(Agora SDK), REST API, WebSocket, C++·Objective-C 네이티브 연동(P/Invoke), Electron, TypeScript, React Native 연동
   메이커스게임즈:
     company: 메이커스게임즈(주)
     role: 클라이언트
     period: 2018.01 – 2020.10
     projects:
-      - name: Conquest of Arkland · 모바일 전략 시뮬레이션
+      - name: Conquest of Arkland (ProjectR) · 모바일 전략 시뮬레이션
         sub: Android, iOS
         items:
           - Unity·C# 기반 모바일 전략 시뮬레이션 게임의 초기 개발부터 소프트 런칭까지 클라이언트 개발
-          - MVC·이벤트 기반 구조와 XML 데이터로 성장·전투·연맹 등 주요 콘텐츠 시스템 개발
-          - 기획자용 Unity Editor 테스트 도구와 Excel→XML 변환·검증 자동화 도구 개발·유지보수
-    stack: Unity, C#, XML, VBA, Unity Editor 확장
+          - 건물·병력·연구 등 성장 콘텐츠 클라이언트를 데이터 변경 이벤트 기반 MVC 방식 구조로 개발
+          - UI 이름 비교·수정용 Unity 에디터 창, 다국어 키 변환 도구(번역 키 3,797개), 기획 엑셀 49종용 VBA 매크로 등 개발 도구 제작
+    stack: Unity, C#, XML, VBA
   위메이드엑스알:
     company: (주)위메이드엑스알
     role: 클라이언트
@@ -75,10 +82,11 @@ experience:
       - name: 이카루스 온라인 북미 서비스
         sub: Windows
         items:
-          - CryEngine3·C++ 기반 PC MMORPG 클라이언트 개발, Nexon America 플랫폼 연동
-          - 약 9만 개 파일의 병렬 다운로드·압축 해제·무결성 검증을 처리하는 멀티스레드 패치 시스템 설계·개발
-          - 네트워크 재접속·분할 패치 등 서비스 안정화와 북미 대응 UI/UX·콘텐츠 개발
-    stack: C++, CryEngine3, WinAPI, STL, ActionScript 3.0, Scaleform
+          - CryEngine3·C++ 기반 PC MMORPG 클라이언트 개발, 북미 퍼블리셔 넥슨의 로그인·플랫폼 연동
+          - 북미 서비스 런칭에 맞춰 넥슨 게임 런처 SDK와 연동한 C++ 멀티스레드 패치 CLI 단독 설계·개발 (약 9만 개 파일, 엔진 pak DLL 연동)
+          - 소켓 오류 분류 기반 끊김 자동 복구(로비 재인증 후 게임 서버 복귀), pak 용량 초과 분할 패치 구현
+          - 마우스 조준형 전투 조작, CPU·GPU 사양 판정, Excel COM 로컬라이징 도구와 북미 대응 UI/UX·콘텐츠 개발
+    stack: C++, CryEngine3, WinAPI, STL, MFC, ActionScript 3.0, Scaleform
   이야소프트:
     company: (주)이야소프트
     role: 클라이언트
@@ -88,7 +96,7 @@ experience:
         sub: Windows
         items:
           - GameBryo·C++ 기반 PC MMORPG 클라이언트 개발, 러시아 서비스 현지화·런칭
-          - Twitter(Twitcurl) 연동 등 SNS 기능과 파티·길드·캐시 아이템 콘텐츠 개발
+          - Twitter(Twitcurl) 연동 등 SNS 기능과 파티·길드·친구 같은 커뮤니티와 유료 아이템 기능 개발
           - 콘텐츠 단위의 클라이언트·서버·DB(MSSQL) 연계 개발
     stack: C++, GameBryo, MFC, MSSQL
 

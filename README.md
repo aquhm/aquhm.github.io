@@ -54,8 +54,8 @@ PC MMORPG부터 모바일 게임,
 
 - Unity·C# 클라이언트와 아키텍처 개발, Kafka·REST API 기반 실시간 데이터 시각화
 - Command 패턴 기반 하이브리드 통신으로 서버 연결에 독립적인 테스트·시연 환경 구축
-- Visual Scripting 변수 접근 코드 생성기와 멀티 사이트 Service Builder 개발
-- 대형 전자 제조사 건물 3개 사이트 관제 적용
+- Visual Scripting 변수 접근 코드 생성기와 고객 현장별 구성·빌드 자동화 도구(Service Builder) 개발
+- 대형 전자 제조사 건물 3개 현장 관제 적용
 
 ---
 

@@ -2,7 +2,7 @@
 layout: portfolio-detail
 title: 마음테
 permalink: /portfolio/maumte/
-description: 사진 한 장과 몇 줄의 글로 하루를 돌아보는 Flutter 앱. MVP는 백엔드 없이 — 회고를 쓰는 LLM도, 읽어 주는 TTS도 기기 안에서 돕니다. 로컬과 원격을 갈아 끼울 수 있는 구조로 처음부터 설계했습니다.
+description: 사진 한 장과 몇 줄의 글로 하루를 돌아보는 Flutter 앱. MVP는 백엔드 없이, 회고를 쓰는 LLM도 읽어 주는 TTS도 기기 안에서 돕니다. 로컬과 원격을 갈아 끼울 수 있는 구조로 처음부터 설계했습니다.
 image: /images/portfolio/maumte_preview.webp
 ---
 
@@ -21,7 +21,7 @@ image: /images/portfolio/maumte_preview.webp
     <p><strong>개발 기간:</strong> 2026.05 - 2026.10 (2026.10 Google Play 출시, 운영 중)</p>
     <p><strong>플랫폼:</strong> Android (Google Play) · iOS 준비 중</p>
     <p><strong>개발 환경:</strong> Flutter, Dart, Riverpod, drift(SQLite), flutter_gemma(MediaPipe LiteRT), ONNX Runtime</p>
-    <p><strong>개발 규모:</strong> 개인 프로젝트. 기획부터 배포·운영까지 전 과정</p>
+    <p><strong>개발 규모:</strong> 1인 개발 (기획·개발·QA·출시·운영)</p>
     <p><strong>개발 방식:</strong> AI 에이전트(Claude Code) 주도 개발. 설계 문서를 먼저 확정하고 작은 단위로 구현·검증</p>
     <p><strong>랜딩페이지:</strong> <a href="https://www.jiteum.com/" target="_blank" rel="noopener noreferrer">https://www.jiteum.com</a></p>
   </div>
@@ -32,7 +32,7 @@ image: /images/portfolio/maumte_preview.webp
     </a>
     <div style="min-width:200px;flex:1;">
       <p style="margin:0 0 4px;"><strong><a href="https://play.google.com/store/apps/details?id=com.weight500.maumte" target="_blank" rel="noopener noreferrer">Google Play에서 설치하기</a></strong></p>
-      <p style="margin:0;font-size:0.85rem;color:#777;">2026년 10월 Google Play 출시, 운영 중 — QR을 스캔하거나 링크에서 바로 설치할 수 있습니다 (Android · iOS 준비 중)</p>
+      <p style="margin:0;font-size:0.85rem;color:#777;">2026년 10월 Google Play 출시, 운영 중. QR을 스캔하거나 링크에서 바로 설치할 수 있습니다 (Android · iOS 준비 중)</p>
     </div>
   </div>
 
@@ -110,11 +110,11 @@ image: /images/portfolio/maumte_preview.webp
   <div class="feature-section">
     <h3>온디바이스 AI</h3>
     <ul>
-      <li>Gemma 4 E2B(2.59GB) 모델을 기기 안에서 돌려 회고 카드 생성 — 글자가 나오는 대로 화면에 보여 주고, 도중에 취소할 수 있으며, 요청이 겹치면 한 번에 하나씩만 처리</li>
+      <li>Gemma 4 E2B(2.59GB) 모델을 기기 안에서 돌려 회고 카드 생성. 글자가 나오는 대로 화면에 보여 주고, 도중에 취소할 수 있으며, 요청이 겹치면 한 번에 하나씩만 처리</li>
       <li>Supertonic TTS 모델을 연동해 회고 카드를 읽어 주는 나레이션 (ONNX Runtime)</li>
-      <li>2.59GB 모델을 앱 안에서 내려받는 다운로드 관리 — 앱이 꺼져도 받던 곳부터 이어받고, 어떤 모델이 설치돼 있는지 기록해 관리</li>
-      <li>회고 생성 방식은 인터페이스 하나로 추상화 — 지금은 온디바이스 모델을 쓰지만, 클라우드 API나 서버로 갈아 끼울 수 있도록 구현을 나란히 준비</li>
-      <li>AI 생성이 실패하면 규칙 기반 생성기가 대신 카드를 만들어, 사용자에게 실패 화면을 보여 주지 않음</li>
+      <li>2.59GB 모델을 앱 안에서 내려받는 다운로드 관리. 앱이 꺼져도 받던 곳부터 이어받고, 어떤 모델이 설치돼 있는지 기록해 관리</li>
+      <li>회고 생성 방식은 인터페이스 하나로 추상화. 지금은 온디바이스 모델을 쓰지만, 클라우드 API나 서버로 갈아 끼울 수 있도록 구현을 나란히 준비</li>
+      <li>생성 결과의 한국어 비율·어조·형식을 검사하는 출력 검증을 두고, 통과하지 못하면 규칙 기반 생성기가 대신 카드를 만들어 사용자에게 실패 화면을 보여 주지 않음</li>
     </ul>
   </div>
 
@@ -124,16 +124,16 @@ image: /images/portfolio/maumte_preview.webp
       <li>회고 카드, 되묻기, 주간 리포트, 발자취 달력, 감정 은하, 뱃지 24종</li>
       <li>잉크 번짐 전환과 보케 배경 등 프래그먼트 셰이더 연출</li>
       <li>로컬 저장(drift). 백업/복원, 앱 잠금, 알림, i18n, 인앱 결제</li>
-      <li>위기 문구를 분류하는 SafetyPolicy — 의료 서비스가 아니라는 경계를 코드로 유지</li>
+      <li>위기 문구를 분류하는 SafetyPolicy. 의료 서비스가 아니라는 경계를 코드로 유지</li>
     </ul>
   </div>
 
   <div class="feature-section">
     <h3>앱 밖</h3>
     <ul>
-      <li>원격 운영 — 정적 JSON 매니페스트 한 장으로 문구·프롬프트·가격을 릴리스 없이 교체 (Cloudflare R2)</li>
-      <li>운영 콘솔 — 게시 전용 Flutter Windows 데스크탑 앱. 앱과 스키마 파서를 공유</li>
-      <li>CI/CD — PR 게이트(GitHub Actions), Slack <code>/build</code> 한 줄로 도는 QA 배포, 릴리스(Codemagic → Play)</li>
+      <li>원격 운영: 정적 JSON 매니페스트 한 장으로 문구·프롬프트·가격을 릴리스 없이 교체 (Cloudflare R2)</li>
+      <li>운영 콘솔: 게시 전용 Flutter Windows 데스크탑 앱. 앱과 스키마 파서를 공유</li>
+      <li>CI/CD: PR 게이트(GitHub Actions), Slack <code>/build</code> 한 줄로 도는 QA 배포(Firebase App Distribution), 릴리스(Codemagic → Google Play)</li>
       <li>랜딩페이지(<a href="https://www.jiteum.com/" target="_blank" rel="noopener noreferrer">www.jiteum.com</a>), 스토어 등록 자산, 법적 고지 3종</li>
     </ul>
   </div>
@@ -338,7 +338,7 @@ image: /images/portfolio/maumte_preview.webp
 
   <div class="challenge-section">
     <h3>추론 취소와 메모리 관리</h3>
-    <p>회고 생성에는 수십 초가 걸리는데, 모바일 환경에서는 사용자가 그 사이에 화면을 떠나는 경우가 많습니다. 떠난 뒤에도 추론이 계속되면 배터리만 소모되므로, 생성 직전과 토큰을 받을 때마다 결과가 여전히 필요한지 확인하고 필요 없으면 네이티브 레벨(MediaPipe stopGeneration)까지 내려가 실제로 중단하도록 구현했습니다. Gemma가 수백 MB를 점유한 상태에서 TTS 모델까지 올리면 저사양 기기에서 버티지 못해, 연출로 넘어가는 시점에 LLM을 해제하고 TTS를 올리는 순서를 고정했습니다.</p>
+    <p>회고 생성에는 수십 초가 걸리는데, 모바일 환경에서는 사용자가 그 사이에 화면을 떠나는 경우가 많습니다. 떠난 뒤에도 추론이 계속되면 배터리만 소모되므로, 생성 직전과 토큰을 받을 때마다 결과가 여전히 필요한지 확인하고 필요 없으면 네이티브 레벨(MediaPipe stopGeneration)까지 내려가 실제로 중단하도록 구현했습니다. 약 2.6GB LLM과 TTS 모델을 함께 올리면 저사양 기기가 버티지 못했는데, 두 모델이 동시에 필요한 순간은 없다는 점에 주목해 회고 생성이 끝나 연출로 넘어갈 때 LLM을 해제한 뒤 TTS를 올리는 순서를 고정했습니다. 덕분에 두 모델을 동시에 메모리에 두지 않고도 회고 생성부터 음성 낭독까지 한 흐름으로 이어집니다.</p>
   </div>
 
   <div class="challenge-section">
